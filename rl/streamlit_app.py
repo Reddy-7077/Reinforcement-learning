@@ -17,8 +17,9 @@ SEED = 42
 st.set_page_config(page_title="RL Trading Dashboard", layout="wide")
 st.title("RL Trading — Equity + Trade Markers")
 
-DATA_DIR = "data"
-MODELS_DIR = "models"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_DIR = os.path.join(BASE_DIR, "data")
+MODELS_DIR = os.path.join(BASE_DIR, "models")
 
 # --- load CSVs
 csv_files = sorted([f for f in os.listdir(DATA_DIR) if f.endswith('.csv')])
