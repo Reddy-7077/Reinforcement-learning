@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+seaborn
+yfinance
+ta
+gymnasium
+gym-anytrading
+stable-baselines3
+torch
+tqdm
+quantstats
+streamlit
+scipy

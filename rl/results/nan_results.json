@@ -1,0 +1,20 @@
+{
+  "ticker": NaN,
+  "rows": 52,
+  "train_rows": 38,
+  "val_rows": 7,
+  "test_rows": 7,
+  "models": {
+    "A2C": {
+      "error": "unsupported operand type(s) for -: 'str' and 'str'"
+    },
+    "PPO": {
+      "error": "unsupported operand type(s) for -: 'str' and 'str'"
+    },
+    "DQN": {
+      "error": "unsupported operand type(s) for -: 'str' and 'str'"
+    }
+  },
+  "best_model": null,
+  "best_sharpe": -1000000000.0
+}

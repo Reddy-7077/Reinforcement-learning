@@ -1,0 +1,19 @@
+Updated pipeline (1Y data + MVA-200)
+
+1) Prepare data: python data_prep.py
+  
+   -> saves CSVs to ./data (includes RSI_14, MVA_50, MVA_200, Volume)
+
+2) Train models:
+   python train_agents_updated.py
+   -> trains A2C, PPO, DQN per stock and saves models to ./models
+   -> outputs results JSONs to ./results
+
+   Note: increase TOTAL_TIMESTEPS in train_agents_updated.py (100k+) for stronger training.
+
+3) Run UI:
+   streamlit run streamlit_app_updated.py
+
+Local reference paper:
+  - paper05.pdf uploaded earlier is available at: /mnt/data/paper05.pdf
+    (use this local path as the file url when packaging or convert to a hosted URL)

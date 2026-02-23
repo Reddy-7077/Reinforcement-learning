@@ -1,0 +1,133 @@
+{
+  "ticker": "RELIANCE",
+  "alg": "A2C",
+  "trials": 6,
+  "timesteps_per_trial": 20000,
+  "best": {
+    "sharpe": -2.7616448152193867,
+    "params": {
+      "learning_rate": 0.000776792423136628,
+      "gamma": 0.999,
+      "ent_coef": 0.0001,
+      "n_steps": 50,
+      "vf_coef": 1.0,
+      "policy_kwargs": {
+        "net_arch": [
+          64,
+          64
+        ]
+      }
+    },
+    "model_path": "results\\RELIANCE_A2C_tuned_best.zip"
+  },
+  "results": [
+    {
+      "trial": 1,
+      "params": {
+        "learning_rate": 0.000776792423136628,
+        "gamma": 0.999,
+        "ent_coef": 0.0001,
+        "n_steps": 50,
+        "vf_coef": 1.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        }
+      },
+      "val_sharpe": -2.7616448152193867,
+      "val_len": 89
+    },
+    {
+      "trial": 2,
+      "params": {
+        "learning_rate": 0.00019004375238737117,
+        "gamma": 0.98,
+        "ent_coef": 0.001,
+        "n_steps": 5,
+        "vf_coef": 0.25,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        }
+      },
+      "val_sharpe": -3.3353582278375753,
+      "val_len": 89
+    },
+    {
+      "trial": 3,
+      "params": {
+        "learning_rate": 0.00019004375238737117,
+        "gamma": 0.98,
+        "ent_coef": 0.001,
+        "n_steps": 5,
+        "vf_coef": 0.25,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        }
+      },
+      "val_sharpe": -3.3353582278375753,
+      "val_len": 89
+    },
+    {
+      "trial": 4,
+      "params": {
+        "learning_rate": 0.00019004375238737117,
+        "gamma": 0.98,
+        "ent_coef": 0.001,
+        "n_steps": 5,
+        "vf_coef": 0.25,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        }
+      },
+      "val_sharpe": -3.3353582278375753,
+      "val_len": 89
+    },
+    {
+      "trial": 5,
+      "params": {
+        "learning_rate": 0.00019004375238737117,
+        "gamma": 0.98,
+        "ent_coef": 0.001,
+        "n_steps": 5,
+        "vf_coef": 0.25,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        }
+      },
+      "val_sharpe": -3.3353582278375753,
+      "val_len": 89
+    },
+    {
+      "trial": 6,
+      "params": {
+        "learning_rate": 0.00019004375238737117,
+        "gamma": 0.98,
+        "ent_coef": 0.001,
+        "n_steps": 5,
+        "vf_coef": 0.25,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        }
+      },
+      "val_sharpe": -3.3353582278375753,
+      "val_len": 89
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "ticker": "INFY",
+  "rows": 495,
+  "train": 347,
+  "val": 74,
+  "test": 74,
+  "models": {
+    "A2C": {
+      "path": "models\\INFY_A2C.zip",
+      "val_total_reward": -68.450927734375,
+      "test_total_reward": 88.27685546875,
+      "val_sharpe": 0.0,
+      "val_steps": 63,
+      "val_net_len": 0
+    },
+    "PPO": {
+      "path": "models\\INFY_PPO.zip",
+      "val_total_reward": -82.828125,
+      "test_total_reward": -80.112548828125,
+      "val_sharpe": 0.0,
+      "val_steps": 63,
+      "val_net_len": 0
+    },
+    "DQN": {
+      "path": "models\\INFY_DQN.zip",
+      "val_total_reward": -7.827392578125,
+      "test_total_reward": -88.0882568359375,
+      "val_sharpe": 0.0,
+      "val_steps": 63,
+      "val_net_len": 0
+    }
+  },
+  "ensemble_weights": {
+    "A2C": 0.3333333333333333,
+    "PPO": 0.3333333333333333,
+    "DQN": 0.3333333333333333
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "ticker": "HDFCBANK",
+  "rows": 495,
+  "train": 347,
+  "val": 74,
+  "test": 74,
+  "models": {
+    "A2C": {
+      "path": "models\\HDFCBANK_A2C.zip",
+      "val_total_reward": 17.598449707031023,
+      "test_total_reward": 46.550048828125114,
+      "val_sharpe": 0.0,
+      "val_steps": 63,
+      "val_net_len": 0
+    },
+    "PPO": {
+      "path": "models\\HDFCBANK_PPO.zip",
+      "val_total_reward": 69.86566162109386,
+      "test_total_reward": -0.5999755859377274,
+      "val_sharpe": 0.0,
+      "val_steps": 63,
+      "val_net_len": 0
+    },
+    "DQN": {
+      "path": "models\\HDFCBANK_DQN.zip",
+      "val_total_reward": 20.02447509765625,
+      "test_total_reward": 32.950073242187045,
+      "val_sharpe": 0.0,
+      "val_steps": 63,
+      "val_net_len": 0
+    }
+  },
+  "ensemble_weights": {
+    "A2C": 0.3333333333333333,
+    "PPO": 0.3333333333333333,
+    "DQN": 0.3333333333333333
+  }
+}

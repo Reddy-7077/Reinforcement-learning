@@ -1,0 +1,38 @@
+{
+  "ticker": "TCS",
+  "rows": 495,
+  "train": 347,
+  "val": 74,
+  "test": 74,
+  "models": {
+    "A2C": {
+      "path": "models\\TCS_A2C.zip",
+      "val_total_reward": -142.513671875,
+      "test_total_reward": -39.100341796875,
+      "val_sharpe": 0.0,
+      "val_steps": 63,
+      "val_net_len": 0
+    },
+    "PPO": {
+      "path": "models\\TCS_PPO.zip",
+      "val_total_reward": -54.869140625,
+      "test_total_reward": -21.151123046875,
+      "val_sharpe": 0.0,
+      "val_steps": 63,
+      "val_net_len": 0
+    },
+    "DQN": {
+      "path": "models\\TCS_DQN.zip",
+      "val_total_reward": -345.69384765625,
+      "test_total_reward": 193.730224609375,
+      "val_sharpe": 0.0,
+      "val_steps": 63,
+      "val_net_len": 0
+    }
+  },
+  "ensemble_weights": {
+    "A2C": 0.3333333333333333,
+    "PPO": 0.3333333333333333,
+    "DQN": 0.3333333333333333
+  }
+}

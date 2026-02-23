@@ -1,0 +1,192 @@
+{
+  "HDFCBANK": {
+    "ticker": "HDFCBANK",
+    "rows": 495,
+    "train": 347,
+    "val": 74,
+    "test": 74,
+    "models": {
+      "A2C": {
+        "path": "models\\HDFCBANK_A2C.zip",
+        "val_total_reward": 17.598449707031023,
+        "test_total_reward": 46.550048828125114,
+        "val_sharpe": 0.0,
+        "val_steps": 63,
+        "val_net_len": 0
+      },
+      "PPO": {
+        "path": "models\\HDFCBANK_PPO.zip",
+        "val_total_reward": 69.86566162109386,
+        "test_total_reward": -0.5999755859377274,
+        "val_sharpe": 0.0,
+        "val_steps": 63,
+        "val_net_len": 0
+      },
+      "DQN": {
+        "path": "models\\HDFCBANK_DQN.zip",
+        "val_total_reward": 20.02447509765625,
+        "test_total_reward": 32.950073242187045,
+        "val_sharpe": 0.0,
+        "val_steps": 63,
+        "val_net_len": 0
+      }
+    },
+    "ensemble_weights": {
+      "A2C": 0.3333333333333333,
+      "PPO": 0.3333333333333333,
+      "DQN": 0.3333333333333333
+    }
+  },
+  "ICICIBANK": {
+    "ticker": "ICICIBANK",
+    "rows": 495,
+    "train": 347,
+    "val": 74,
+    "test": 74,
+    "models": {
+      "A2C": {
+        "path": "models\\ICICIBANK_A2C.zip",
+        "val_total_reward": 38.89990234375,
+        "test_total_reward": -57.499755859375,
+        "val_sharpe": 0.0,
+        "val_steps": 63,
+        "val_net_len": 0
+      },
+      "PPO": {
+        "path": "models\\ICICIBANK_PPO.zip",
+        "val_total_reward": 0.2969970703125,
+        "test_total_reward": 15.60009765625,
+        "val_sharpe": 0.0,
+        "val_steps": 63,
+        "val_net_len": 0
+      },
+      "DQN": {
+        "path": "models\\ICICIBANK_DQN.zip",
+        "val_total_reward": 5.8548583984375,
+        "test_total_reward": -78.89990234375,
+        "val_sharpe": 0.0,
+        "val_steps": 63,
+        "val_net_len": 0
+      }
+    },
+    "ensemble_weights": {
+      "A2C": 0.3333333333333333,
+      "PPO": 0.3333333333333333,
+      "DQN": 0.3333333333333333
+    }
+  },
+  "INFY": {
+    "ticker": "INFY",
+    "rows": 495,
+    "train": 347,
+    "val": 74,
+    "test": 74,
+    "models": {
+      "A2C": {
+        "path": "models\\INFY_A2C.zip",
+        "val_total_reward": -68.450927734375,
+        "test_total_reward": 88.27685546875,
+        "val_sharpe": 0.0,
+        "val_steps": 63,
+        "val_net_len": 0
+      },
+      "PPO": {
+        "path": "models\\INFY_PPO.zip",
+        "val_total_reward": -82.828125,
+        "test_total_reward": -80.112548828125,
+        "val_sharpe": 0.0,
+        "val_steps": 63,
+        "val_net_len": 0
+      },
+      "DQN": {
+        "path": "models\\INFY_DQN.zip",
+        "val_total_reward": -7.827392578125,
+        "test_total_reward": -88.0882568359375,
+        "val_sharpe": 0.0,
+        "val_steps": 63,
+        "val_net_len": 0
+      }
+    },
+    "ensemble_weights": {
+      "A2C": 0.3333333333333333,
+      "PPO": 0.3333333333333333,
+      "DQN": 0.3333333333333333
+    }
+  },
+  "RELIANCE": {
+    "ticker": "RELIANCE",
+    "rows": 495,
+    "train": 347,
+    "val": 74,
+    "test": 74,
+    "models": {
+      "A2C": {
+        "path": "models\\RELIANCE_A2C.zip",
+        "val_total_reward": -78.287353515625,
+        "test_total_reward": -8.6998291015625,
+        "val_sharpe": 0.0,
+        "val_steps": 63,
+        "val_net_len": 0
+      },
+      "PPO": {
+        "path": "models\\RELIANCE_PPO.zip",
+        "val_total_reward": -14.5421142578125,
+        "test_total_reward": 127.5994873046875,
+        "val_sharpe": 0.0,
+        "val_steps": 63,
+        "val_net_len": 0
+      },
+      "DQN": {
+        "path": "models\\RELIANCE_DQN.zip",
+        "val_total_reward": 30.478515625,
+        "test_total_reward": 7.3001708984375,
+        "val_sharpe": 0.0,
+        "val_steps": 63,
+        "val_net_len": 0
+      }
+    },
+    "ensemble_weights": {
+      "A2C": 0.3333333333333333,
+      "PPO": 0.3333333333333333,
+      "DQN": 0.3333333333333333
+    }
+  },
+  "TCS": {
+    "ticker": "TCS",
+    "rows": 495,
+    "train": 347,
+    "val": 74,
+    "test": 74,
+    "models": {
+      "A2C": {
+        "path": "models\\TCS_A2C.zip",
+        "val_total_reward": -142.513671875,
+        "test_total_reward": -39.100341796875,
+        "val_sharpe": 0.0,
+        "val_steps": 63,
+        "val_net_len": 0
+      },
+      "PPO": {
+        "path": "models\\TCS_PPO.zip",
+        "val_total_reward": -54.869140625,
+        "test_total_reward": -21.151123046875,
+        "val_sharpe": 0.0,
+        "val_steps": 63,
+        "val_net_len": 0
+      },
+      "DQN": {
+        "path": "models\\TCS_DQN.zip",
+        "val_total_reward": -345.69384765625,
+        "test_total_reward": 193.730224609375,
+        "val_sharpe": 0.0,
+        "val_steps": 63,
+        "val_net_len": 0
+      }
+    },
+    "ensemble_weights": {
+      "A2C": 0.3333333333333333,
+      "PPO": 0.3333333333333333,
+      "DQN": 0.3333333333333333
+    }
+  }
+}

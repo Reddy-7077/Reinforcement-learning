@@ -1,0 +1,38 @@
+{
+  "ticker": "ICICIBANK",
+  "rows": 495,
+  "train": 347,
+  "val": 74,
+  "test": 74,
+  "models": {
+    "A2C": {
+      "path": "models\\ICICIBANK_A2C.zip",
+      "val_total_reward": 38.89990234375,
+      "test_total_reward": -57.499755859375,
+      "val_sharpe": 0.0,
+      "val_steps": 63,
+      "val_net_len": 0
+    },
+    "PPO": {
+      "path": "models\\ICICIBANK_PPO.zip",
+      "val_total_reward": 0.2969970703125,
+      "test_total_reward": 15.60009765625,
+      "val_sharpe": 0.0,
+      "val_steps": 63,
+      "val_net_len": 0
+    },
+    "DQN": {
+      "path": "models\\ICICIBANK_DQN.zip",
+      "val_total_reward": 5.8548583984375,
+      "test_total_reward": -78.89990234375,
+      "val_sharpe": 0.0,
+      "val_steps": 63,
+      "val_net_len": 0
+    }
+  },
+  "ensemble_weights": {
+    "A2C": 0.3333333333333333,
+    "PPO": 0.3333333333333333,
+    "DQN": 0.3333333333333333
+  }
+}
